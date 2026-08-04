@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ bot_name }}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>{{ bot_name }}</h1>
+      <div class="status-wrap">
+        <span class="status-dot" id="status"></span>
+        <span class="status-text" id="status-text">连接中</span>
+      </div>
+    </header>
+
+    <main id="chat-box">
+      <div class="msg assistant">
+        <div class="bubble">哼，你来了啊。我是 {{ bot_name }}，反正闲着也是闲着，陪你聊两句也不是不行…有什么想问的赶紧说喵。</div>
+      </div>
+    </main>
+
+    <footer class="composer">
+      <div id="preview-bar"></div>
+      <div class="composer-box">
+        <label class="upload-btn" title="上传图片">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+          <input type="file" id="file-input" accept="image/*" hidden>
+        </label>
+        <textarea id="input" rows="1" placeholder="给 {{ bot_name }} 发消息…"></textarea>
+        <button id="send" aria-label="发送">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </div>
+      <div class="hint">Enter 发送 · Shift+Enter 换行 · 点击 📷 上传图片</div>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

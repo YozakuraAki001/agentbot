@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Env
+.env
+config.yaml
+
+# Runtime
+data/*.db
+data/*.log
+
+# 沙箱运行产物
+sandbox/workspace/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+.pytest_cache/
+.ruff_cache/
+memory/
